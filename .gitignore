@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+
+# Jupyter / editor / OS files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Reproduction outputs and generated artifacts
+outputs/
+outputs_*/
+*.log
+run_all_calibrated_log.json
+
+# Model checkpoints / experiment trackers
+checkpoints/
+models/
+wandb/
+runs/
+*.pt
+*.pth
+*.ckpt
+
+# Large generated datasets; keep source paper/docs tracked
+*.npz
+*.npy
+*.pkl
+*.pickle

@@ -1,0 +1,6 @@
+﻿numpy>=1.24
+matplotlib>=3.7
+scipy>=1.10
+pytest>=8
+# Optional for future neural-network training extensions:
+# torch>=2
